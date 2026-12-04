@@ -1,6 +1,6 @@
 {
   "$GMProject":"v1",
-  "%Name":"Platformer",
+  "%Name":"lidu",
   "AudioGroups":[
     {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
@@ -33,7 +33,7 @@
   "MetaData":{
     "IDEVersion":"2024.13.1.193",
   },
-  "name":"Platformer",
+  "name":"lidu",
   "resources":[
     {"id":{"name":"Note1","path":"notes/Note1/Note1.yy",},},
     {"id":{"name":"Object10","path":"objects/Object10/Object10.yy",},},

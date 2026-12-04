@@ -4,8 +4,8 @@
   "momentList":[],
   "name":"Timeline1",
   "parent":{
-    "name":"Platformer",
-    "path":"Platformer.yyp",
+    "name":"lidu",
+    "path":"lidu.yyp",
   },
   "resourceType":"GMTimeline",
   "resourceVersion":"2.0",

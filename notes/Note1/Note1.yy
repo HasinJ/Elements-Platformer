@@ -3,8 +3,8 @@
   "%Name":"Note1",
   "name":"Note1",
   "parent":{
-    "name":"Platformer",
-    "path":"Platformer.yyp",
+    "name":"lidu",
+    "path":"lidu.yyp",
   },
   "resourceType":"GMNotes",
   "resourceVersion":"2.0",

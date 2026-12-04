@@ -8,8 +8,8 @@
   "name":"Object10",
   "overriddenProperties":[],
   "parent":{
-    "name":"Platformer",
-    "path":"Platformer.yyp",
+    "name":"lidu",
+    "path":"lidu.yyp",
   },
   "parentObjectId":null,
   "persistent":false,

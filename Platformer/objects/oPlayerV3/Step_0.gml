@@ -48,8 +48,6 @@ function checkOnGround()
 function checkYcollision()
 {
     // Check collision before reaching target
-	// TODO:
-	// - Have object recognition be one thing, and actual application of object be another
 	var inst = instance_place(x, y + vertical_speed, obj_platform);
     if (inst != noone)
     {
@@ -80,7 +78,6 @@ function firstJump(plat_inst=noone)
 	{
 		plat_inst.startFollowing(id);
 	}
-	//vertical_speed = jump_speed;
 	vertical_speed = lengthdir_y(-jump_speed, image_angle - 90); 
 	on_ground = false; // need to tell we're not on ground
 }
@@ -127,12 +124,12 @@ function checkJumping()
 	}
 	
 	// NEED TO REMOVE, JUST TESTING PURPOSES
-	else if (jump_count=1 && keyboard_check_pressed(vk_up))
-	{
-	    platform = noone;
-		secondJump();
-		jump_count=0;
-	}
+	//else if (jump_count=1 && keyboard_check_pressed(vk_up))
+	//{
+	//    platform = noone;
+	//	secondJump();
+	//	jump_count=0;
+	//}
 }
 
 function checkRotation()
@@ -190,6 +187,7 @@ function main()
 		}
 	}
 	
+	// Final frame applications after math is done
 	x += horizontal_speed;
 	x = round(x);
 	y += vertical_speed;

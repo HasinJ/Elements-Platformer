@@ -102,7 +102,7 @@ function main()
 		tolerance = abs(follow_target.vertical_speed) + 2; 
 	}
 	
-	// Follow player if attached 
+	//////// Follow player if attached ////////
 	// if it's still above -> && follow_target.bbox_bottom <= bbox_top + tolerance && follow_target.bbox_right > bbox_left && follow_target.bbox_left < bbox_right)
 	if (follow_target != noone && instance_exists(follow_target) && follow_target.platform = id)
 	{
@@ -116,22 +116,10 @@ function main()
 	}
 	else if follow_target == noone || !instance_exists(follow_target)
 	{
-		//if !place_meeting(x, y + vertical_speed, oWall)
-		//{
-		//	is_falling = true;
-		//	if pixel_instance == noone
-		//	{
-		//		pixel_instance = instance_create_layer(x, y + vertical_speed, "Instances", oPixel);
-		//	}
-		//	else
-		//	{
-		//		pixel_instance.y = y+vertical_speed;
-		//	}
-		//}
 		is_following = false;
 	}
 	
-	// falling
+	//////// Falling ////////
 	if (is_following == false)
     {
         vertical_speed += grav;
@@ -163,19 +151,8 @@ function main()
 			}
 
             vertical_speed = 0;
-            is_falling = false;
-			//resetObject();
         }
     }
-	
-	
-	//checkOnGround();
-	
-	//obj_platform = oWall
-	//if platform!=noone
-	//{
-	//	yCollisionPlatform();
-	//}
 }
 
 main();

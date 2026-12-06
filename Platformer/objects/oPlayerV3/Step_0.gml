@@ -15,19 +15,30 @@ function escReset()
 	{
 		print("put debugger breakpoint here");
 	}
-	
 }
 
 function checkXcollision()
 {
-	if (place_meeting(x + horizontal_speed, y, obj_platform)) 
-	{
-	    while (!place_meeting(x + sign(horizontal_speed), y, obj_platform)) 
+	if (place_meeting(x + horizontal_speed, y, obj_platform))
+    {
+		while (!place_meeting(x + sign(horizontal_speed), y, obj_platform))
 		{
-	        x += sign(horizontal_speed);
-	    }
-	    horizontal_speed = 0;
+			x += sign(horizontal_speed);
+		}
+		horizontal_speed=0;
 	}
+
+	// Check collision before reaching target
+	//var inst = instance_place(x + sign(horizontal_speed), y, obj_platform);
+    //if (inst != noone)
+    //{
+	//    while (!place_meeting(x + sign(horizontal_speed), y, inst)) 
+	//	{
+	//        x += sign(horizontal_speed);
+	//    }
+	//    horizontal_speed = 0;
+	//}
+	
 }
 
 function checkOnGround()

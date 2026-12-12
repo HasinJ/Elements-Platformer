@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0" pages="2">
   <diagram name="Page-1" id="BnbvyaOT_vO8Rth5V9e3">
-    <mxGraphModel dx="2371" dy="829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3180" dy="1443" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -19,18 +19,18 @@
           <mxGeometry height="30" width="140" y="90" as="geometry" />
         </mxCell>
         <mxCell id="A49KD2nKRxiiyZH7kdmM-32" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Gameplay ideas" vertex="1">
-          <mxGeometry height="560" width="350" x="-825" y="640" as="geometry">
+          <mxGeometry height="650" width="350" x="-825" y="640" as="geometry">
             <mxRectangle height="30" width="120" x="-825" y="640" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="A49KD2nKRxiiyZH7kdmM-33" parent="A49KD2nKRxiiyZH7kdmM-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Emotion bar - affects gameplay attributes" vertex="1">
-          <mxGeometry height="30" width="350" y="30" as="geometry" />
+        <mxCell id="A49KD2nKRxiiyZH7kdmM-33" parent="A49KD2nKRxiiyZH7kdmM-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Emotion bar - affects gameplay attributes&lt;/div&gt;&lt;div&gt;Use of an ability (kills, objects, blocks, effects applied) warps/buffs the use of that ability&lt;/div&gt;&lt;div&gt;If quick enough, can combine elements, as the use increases, so does the ability to combine said elements&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="350" y="30" as="geometry" />
         </mxCell>
         <mxCell id="A49KD2nKRxiiyZH7kdmM-34" parent="A49KD2nKRxiiyZH7kdmM-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Objective constantly changes&lt;br&gt;&lt;div&gt;- Carry obj&lt;/div&gt;&lt;div&gt;- Kill obj&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="350" y="60" as="geometry" />
+          <mxGeometry height="60" width="350" y="150" as="geometry" />
         </mxCell>
         <mxCell id="A49KD2nKRxiiyZH7kdmM-35" parent="A49KD2nKRxiiyZH7kdmM-32" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ul&gt;&lt;li&gt;&amp;nbsp;Slow motion timer when controlling objects&lt;/li&gt;&lt;li&gt;&amp;nbsp;Using one stick for character and another stick for moving elements&lt;/li&gt;&lt;li&gt;instead of having another input, when the character goes near the element, that element&#39;s attribute affects the character&lt;/li&gt;&lt;ul&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;li&gt;water is grabbable&lt;/li&gt;&lt;ul&gt;&lt;li&gt;spits from legs/mouth forward&lt;/li&gt;&lt;li&gt;debuff stance&lt;/li&gt;&lt;/ul&gt;&lt;li&gt;Air is evasive stance&lt;/li&gt;&lt;li&gt;Fire is DOT stance&lt;/li&gt;&lt;/ul&gt;&lt;ul&gt;&lt;li&gt;attack mode&lt;/li&gt;&lt;ul&gt;&lt;li&gt;water slices, like a sword&lt;/li&gt;&lt;li&gt;earth moves things around&lt;/li&gt;&lt;li&gt;air pushes back&lt;/li&gt;&lt;li&gt;fire shoots and burns&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="440" width="350" y="120" as="geometry" />
+          <mxGeometry height="440" width="350" y="210" as="geometry" />
         </mxCell>
         <mxCell id="A49KD2nKRxiiyZH7kdmM-39" parent="1" style="swimlane;startSize=0;" value="" vertex="1">
           <mxGeometry height="390" width="800" x="-825" y="210" as="geometry" />
@@ -124,7 +124,7 @@
             <mxRectangle height="30" width="120" x="-825" y="640" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="0w5Cd0JNbqC4bOQ2utRc-6" parent="0w5Cd0JNbqC4bOQ2utRc-5" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ol&gt;&lt;li&gt;grab water to evade&lt;/li&gt;&lt;li&gt;grab water to slide/stick&lt;/li&gt;&lt;li&gt;grab water to climb&lt;/li&gt;&lt;/ol&gt;&lt;ul&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Attack&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;debuff stance&amp;nbsp;can slow/stun whatever&lt;/li&gt;&lt;li&gt;sword&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;/ol&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
+        <mxCell id="0w5Cd0JNbqC4bOQ2utRc-6" parent="0w5Cd0JNbqC4bOQ2utRc-5" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ol&gt;&lt;li&gt;grab water to evade&lt;/li&gt;&lt;li&gt;grab water to slide/stick&lt;/li&gt;&lt;li&gt;grab water to climb&lt;/li&gt;&lt;/ol&gt;&lt;ul&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Attack&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;debuff stance&amp;nbsp;can slow/stun or increase the damage of sword attacks&lt;/li&gt;&lt;li&gt;sword&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;/ol&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="440" width="350" y="30" as="geometry" />
         </mxCell>
         <mxCell id="0w5Cd0JNbqC4bOQ2utRc-7" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Air&lt;/div&gt;" vertex="1">
@@ -132,7 +132,7 @@
             <mxRectangle height="30" width="120" x="-825" y="640" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="0w5Cd0JNbqC4bOQ2utRc-8" parent="0w5Cd0JNbqC4bOQ2utRc-7" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ol&gt;&lt;li&gt;grab air to evade&amp;nbsp;&lt;/li&gt;&lt;li&gt;grab air to fly/levitate/stick&lt;/li&gt;&lt;/ol&gt;&lt;ul&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Attack&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;if released at the end, pushes then does damage&lt;/li&gt;&lt;li&gt;evasive, so dodging/invuln&lt;/li&gt;&lt;/ol&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
+        <mxCell id="0w5Cd0JNbqC4bOQ2utRc-8" parent="0w5Cd0JNbqC4bOQ2utRc-7" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ol&gt;&lt;li&gt;grab air to evade&amp;nbsp;&lt;/li&gt;&lt;li&gt;grab air to fly/levitate/stick&lt;/li&gt;&lt;/ol&gt;&lt;ul&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Attack&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;if released at the end, pushes then does damage&lt;/li&gt;&lt;li&gt;Lingers in the air for a bit to buff attacks?&lt;/li&gt;&lt;li&gt;evasive, so dodging/invuln&lt;/li&gt;&lt;/ol&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="440" width="350" y="30" as="geometry" />
         </mxCell>
         <mxCell id="0w5Cd0JNbqC4bOQ2utRc-9" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Fire" vertex="1">
@@ -140,7 +140,7 @@
             <mxRectangle height="30" width="120" x="-825" y="640" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="0w5Cd0JNbqC4bOQ2utRc-10" parent="0w5Cd0JNbqC4bOQ2utRc-9" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ol&gt;&lt;li&gt;upward movement, not sure right now&lt;/li&gt;&lt;/ol&gt;&lt;ul&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Attack&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;if released at the end, burns/dot&lt;/li&gt;&lt;/ol&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
+        <mxCell id="0w5Cd0JNbqC4bOQ2utRc-10" parent="0w5Cd0JNbqC4bOQ2utRc-9" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ol&gt;&lt;li&gt;upward movement, not sure right now&lt;/li&gt;&lt;/ol&gt;&lt;ul&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Attack&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;if released at the end, burns/dot&lt;/li&gt;&lt;li&gt;Fireball?&lt;/li&gt;&lt;li&gt;Channel ability?&lt;/li&gt;&lt;li&gt;May be the most bang for your buck based on options&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="440" width="350" y="30" as="geometry" />
         </mxCell>
       </root>

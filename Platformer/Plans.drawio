@@ -1,11 +1,11 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0" pages="2">
-  <diagram name="Page-1" id="BnbvyaOT_vO8Rth5V9e3">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+  <diagram name="gameplay" id="BnbvyaOT_vO8Rth5V9e3">
+    <mxGraphModel dx="3112" dy="1198" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="A49KD2nKRxiiyZH7kdmM-28" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;DLC thoughts&lt;/div&gt;" vertex="1">
-          <mxGeometry height="120" width="140" x="-440" y="640" as="geometry">
+          <mxGeometry height="120" width="140" x="-450" y="640" as="geometry">
             <mxRectangle height="30" width="110" x="-170" y="620" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -143,11 +143,19 @@
         <mxCell id="0w5Cd0JNbqC4bOQ2utRc-10" parent="0w5Cd0JNbqC4bOQ2utRc-9" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Movement&lt;/div&gt;&lt;ol&gt;&lt;li&gt;upward movement, not sure right now&lt;/li&gt;&lt;/ol&gt;&lt;ul&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Attack&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;if released at the end, burns/dot&lt;/li&gt;&lt;li&gt;Fireball?&lt;/li&gt;&lt;li&gt;Channel ability?&lt;/li&gt;&lt;li&gt;May be the most bang for your buck based on options&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="440" width="350" y="30" as="geometry" />
         </mxCell>
+        <mxCell id="RLJXjDV96aH2kz9Gy_---1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LEVELS" vertex="1">
+          <mxGeometry height="470" width="350" x="100" y="105" as="geometry">
+            <mxRectangle height="30" width="120" x="-825" y="640" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RLJXjDV96aH2kz9Gy_---2" parent="RLJXjDV96aH2kz9Gy_---1" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;4x3 different rooms&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;each one per element&lt;/li&gt;&lt;li&gt;one per decision level youre at&lt;/li&gt;&lt;li&gt;dictates npc spawn&lt;/li&gt;&lt;li&gt;dictates npc dialogue&lt;/li&gt;&lt;li&gt;enemy level&lt;/li&gt;&lt;li&gt;enemy density&lt;/li&gt;&lt;li&gt;extra elements?&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;ul&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="440" width="350" y="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="A8arWtcLr7z0lA4roJUY" name="story">
-    <mxGraphModel dx="2249" dy="1393" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2803" dy="1736" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />

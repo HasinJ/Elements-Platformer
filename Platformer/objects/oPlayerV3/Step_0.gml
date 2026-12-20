@@ -19,25 +19,31 @@ function escReset()
 
 function checkXcollision()
 {
-	if (place_meeting(x + horizontal_speed, y, obj_platform))
-    {
-		while (!place_meeting(x + sign(horizontal_speed), y, obj_platform))
-		{
-			x += sign(horizontal_speed);
-		}
-		horizontal_speed=0;
-	}
+	//if (place_meeting(x + horizontal_speed, y, obj_platform))
+    //{
+	//	while (!place_meeting(x + sign(horizontal_speed), y, obj_platform))
+	//	{
+	//		x += sign(horizontal_speed);
+	//	}
+	//	horizontal_speed=0;
+	//}
+	
+	
 
 	// Check collision before reaching target
-	//var inst = instance_place(x + sign(horizontal_speed), y, obj_platform);
-    //if (inst != noone)
-    //{
-	//    while (!place_meeting(x + sign(horizontal_speed), y, inst)) 
-	//	{
-	//        x += sign(horizontal_speed);
-	//    }
-	//    horizontal_speed = 0;
-	//}
+	var inst = instance_place(x + horizontal_speed, y, obj_platform);
+    if (inst != noone)
+    {
+		if (inst.object_index==oWall.object_index || (inst.object_index == oMoveableWall.object_index && inst.is_following == false))
+		{
+		    while (!place_meeting(x + sign(horizontal_speed), y, inst)) 
+			{
+		        x += sign(horizontal_speed);
+		    }
+		    horizontal_speed = 0;
+			launch_speed=0;
+		}
+	}
 	
 }
 
@@ -90,7 +96,7 @@ function firstJump(plat_inst=noone)
 		plat_inst.startFollowing(id);
 	}
 	vertical_speed = lengthdir_y(-jump_speed, image_angle - 90); 
-	on_ground = false; // need to tell we're not on ground
+	on_ground = false;
 }
 
 function secondJump(plat_inst=noone)
@@ -99,19 +105,15 @@ function secondJump(plat_inst=noone)
 	{
 		plat_inst.startFalling(vertical_speed);
 	}
-	//vertical_speed = jump_speed - 0.5;
-	print("image angle:");
-	print(image_angle);
-	vertical_speed   = -lengthdir_y(jump_speed - 0.5, image_angle - 90); //second jump is a little higher
-	horizontal_speed = -lengthdir_x(jump_speed, image_angle - 90);
-	on_ground = false; // this is so that for this frame, horizontal speed isnt getting reset
+	vertical_speed   = -lengthdir_y(second_jump_spd, image_angle - 90);
+	launch_speed = -lengthdir_x(jump_speed, image_angle - 90);
+	on_ground = false; // this is so that for THIS frame, on_ground logic isnt triggering
 }
 
 function checkJumping()
 {
 	if (on_ground && keyboard_check_pressed(vk_up))
 	{
-	    // Only allow jump-follow if standing on the special platform
 	    if (platform != noone && platform.object_index == oMoveableWall.object_index)
 	    {	
 			platform.jump_count += 1;
@@ -165,12 +167,14 @@ function main()
 	var move_dir = keyboard_check(vk_right) - keyboard_check(vk_left);
 	if move_dir != 0
 	{
-		horizontal_speed = move_dir * walk_speed;
+		horizontal_speed = move_dir * walk_speed + launch_speed;
 	}
+
+	launch_speed -= clamp(launch_speed, -launch_friction, launch_friction); //lowers launch speed
 
 	if (vertical_speed < 0)           // upwards motion (lower # means = more float)
 	    vertical_speed += grv * 0.7;
-	else					          // downwards motion
+	else					       
 	    vertical_speed += grv;
 	
 	// X collision

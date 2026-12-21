@@ -9,6 +9,8 @@ function stop()
 	show_debug_message("pausing");
 }
 
+
+
 function yCollisionPlatform()
 {
 	if on_ground
@@ -93,8 +95,31 @@ function startFalling(player_speed=0)
 	}
 }
 
+function checkLaunch()
+{
+    var airborne = !is_following && !place_meeting(x, y + 1, oWall);
+
+    // Launch: on the ground, A pressed, player within 2px but not standing on me
+    if (!airborne && !is_following && keyboard_check_pressed(ord("A")))
+    {
+        var p = collision_rectangle(bbox_left - launch_range, bbox_top - launch_range, bbox_right + launch_range, bbox_bottom + launch_range,
+                                    oPlayerV3, true, false);
+        if (p != noone && p.platform != id)
+        {
+            vertical_speed = launch_speed;
+        }
+    }
+    // Throw: in the air and not already thrown, S pressed, player holding a direction
+    else if (airborne && horizontal_speed == 0 && keyboard_check_pressed(ord("S")))
+    {
+        horizontal_speed = -sign(oPlayerV3.image_xscale) * throw_speed;
+    }
+}
+
 function main()
 {
+	checkLaunch();
+	
 	// following player
 	var tolerance = 2; //to continue follow with some slack
 	if follow_target != noone
@@ -153,6 +178,9 @@ function main()
             vertical_speed = 0;
         }
     }
+	
+    x += horizontal_speed;
+	x = round(x);
 }
 
 main();

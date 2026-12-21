@@ -12,3 +12,4 @@ platform = noone;
 obj_platform = oWall
 rotation_speed = 0;
 base_rotational_speed = 2;
+move_dir = 0;

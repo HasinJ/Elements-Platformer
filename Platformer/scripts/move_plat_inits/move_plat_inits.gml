@@ -19,6 +19,8 @@ function setMovingPlatformVariables(){
 	obj_platform = oWall;
 	grav = 0.6;
 	pixel_instance = noone;
+	
+	horizontal_speed = 0;
 }
 
 function resetObject()

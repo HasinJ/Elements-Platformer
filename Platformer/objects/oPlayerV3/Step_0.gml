@@ -151,7 +151,7 @@ function checkRotation()
 	{
 		var rotat_dir = keyboard_check(ord("A")) - keyboard_check(ord("D"));
 		rotation_speed += rotat_dir * base_rotational_speed;
-	}
+	} 
 	else if platform == noone && image_angle != 0
 	{
 		var difference = angle_difference(0, image_angle); //distance to move to
@@ -164,10 +164,11 @@ function main()
 	escReset();
 
 	//-1 for left, 0 for nothing, 1 for right
-	var move_dir = keyboard_check(vk_right) - keyboard_check(vk_left);
+	move_dir = keyboard_check(vk_right) - keyboard_check(vk_left);
 	if move_dir != 0
 	{
 		horizontal_speed = move_dir * walk_speed + launch_speed;
+		image_xscale = move_dir * abs(image_xscale);   // face the way you move
 	}
 
 	launch_speed -= clamp(launch_speed, -launch_friction, launch_friction); //lowers launch speed

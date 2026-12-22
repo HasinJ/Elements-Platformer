@@ -113,6 +113,8 @@ function checkLaunch()
     else if (airborne && horizontal_speed == 0 && keyboard_check_pressed(ord("S")))
     {
         horizontal_speed = -sign(oPlayerV3.image_xscale) * throw_speed;
+		vertical_speed = 0;
+		grav = 0;
     }
 }
 
@@ -147,7 +149,7 @@ function main()
 	//////// Falling ////////
 	if (is_following == false)
     {
-        vertical_speed += grav;
+        //vertical_speed += grav;
 		y_length = lengthdir_y(vertical_speed, image_angle - 90);
 
         if (!place_meeting(x, y + y_length, oWall))

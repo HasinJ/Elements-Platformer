@@ -17,9 +17,8 @@ function setMovingPlatformVariables(){
 
 	walk_speed = 4;
 	obj_platform = oWall;
-	grav = 0.6;
+	grav = 0.6
 	pixel_instance = noone;
-	
 	horizontal_speed = 0;
 }
 

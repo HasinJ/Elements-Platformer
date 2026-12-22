@@ -13,3 +13,5 @@ obj_platform = oWall
 rotation_speed = 0;
 base_rotational_speed = 2;
 move_dir = 0;
+stick_target = noone;
+stick_along = 0; // position along the platform's surface, measured from its center
